@@ -1,15 +1,12 @@
 # Flower
 
-A personal red-rose gift page with a self-hosted photographic rose, slow natural sway, and a handwritten recipient name.
+A personal red-rose gift page with a more detailed rose artwork, animated dew beads, delicate wind strokes, and a handwritten recipient name.
 
 ## Personalize
 Tap the name at the top and type a recipient name. It is saved in the URL as `?name=...`, so the personalized address can be shared.
 
-## Design
-Pure black background, deep crimson rose, dew highlights, green leaves, delicate wind strokes, and a slow independent bloom shimmer. No external animation embed or creator watermark.
+## Animation
+The rose gently sways; a separate overlay animates individual glass-like water droplets along the petals and leaves, with different timings and travel paths. Additional light glints and soft wind strokes keep the motion alive without making the scene busy.
 
-## Run locally
-Open `index.html` in a modern browser. No build tools or JavaScript dependencies are required.
-
-## Publish
-Open **Settings → Pages**, set the source to **GitHub Actions**, and let the included workflow deploy the `main` branch. The site URL will be `https://prbcodex.github.io/Flower/`.
+## Resolution
+The image currently deployed at `assets/red-rose.webp` is the repository's compact source. A 4K-sized portrait master has been prepared separately for replacement.

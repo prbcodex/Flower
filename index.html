@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#020102">
+  <meta name="description" content="One beautiful red rose, made for someone special.">
+  <title>A Rose for You</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Allura&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="gift">
+    <header class="dedication">
+      <p class="eyebrow">A LITTLE SOMETHING FOR</p>
+      <label class="name-line" for="recipient-name">
+        <span class="ornament" aria-hidden="true">✧</span>
+        <input id="recipient-name" type="text" maxlength="32" placeholder="someone special"
+          autocomplete="off" spellcheck="false" aria-label="Write the recipient's name">
+        <span class="ornament" aria-hidden="true">✧</span>
+      </label>
+      <p class="hint">tap to write a name</p>
+    </header>
+
+    <section class="rose-stage" aria-label="A realistic red rose moving gently in the breeze">
+      <div class="rose-aura" aria-hidden="true"></div>
+      <div class="wind wind-a" aria-hidden="true"></div>
+      <div class="wind wind-b" aria-hidden="true"></div>
+      <div class="wind wind-c" aria-hidden="true"></div>
+      <div class="rose-plant">
+        <img class="rose-photo" src="assets/red-rose.webp"
+          alt="A deep crimson rose with dew-covered petals, a green stem and natural leaves" draggable="false">
+        <img class="rose-photo rose-bloom-motion" src="assets/red-rose.webp" alt="" aria-hidden="true" draggable="false">
+      </div>
+      <span class="floating-glint glint-a" aria-hidden="true"></span>
+      <span class="floating-glint glint-b" aria-hidden="true"></span>
+    </section>
+
+    <footer class="ending">
+      <span class="divider" aria-hidden="true"></span>
+      <p>For the moments that deserve to bloom.</p>
+      <span class="heart" aria-hidden="true">♥</span>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
